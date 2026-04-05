@@ -1,5 +1,4 @@
-# PRODIGY_DS_02
-Internship task 2
+
 # Titanic Dataset – Data Cleaning and Exploratory Data Analysis (EDA)
 
 ## Project Overview
